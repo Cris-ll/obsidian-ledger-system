@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-29T04:28:42.254Z",
+    "selectedMonth": "2026-05",
+    "months": [
+      "2026-05"
+    ],
+    "ledgerFiles": [
+      "2026-05.md"
+    ],
+    "entryCount": 0,
+    "vaultRoot": "C:\\Users\\15089\\my-vault\\CN"
+  },
+  "config": {
+    "incomeTarget": 10000,
+    "assetAccounts": [
+      {
+        "name": "微信",
+        "initialBalance": 0
+      },
+      {
+        "name": "支付宝",
+        "initialBalance": 0
+      },
+      {
+        "name": "中国银行储蓄卡",
+        "initialBalance": 0
+      },
+      {
+        "name": "现金",
+        "initialBalance": 0
+      }
+    ],
+    "debtAccounts": [
+      {
+        "name": "花呗",
+        "initialDebt": 0
+      },
+      {
+        "name": "借呗",
+        "initialDebt": 0
+      },
+      {
+        "name": "美团月付",
+        "initialDebt": 0
+      },
+      {
+        "name": "中国银行信用卡",
+        "initialDebt": 0
+      },
+      {
+        "name": "其他负债",
+        "initialDebt": 0
+      }
+    ],
+    "receivables": [
+      {
+        "contact": "示例对象",
+        "initialAmount": 0
+      }
+    ],
+    "personalDebts": [
+      {
+        "contact": "示例对象",
+        "initialAmount": 0
+      }
+    ],
+    "budgets": [
+      {
+        "category": "餐饮",
+        "monthlyBudget": 1100
+      },
+      {
+        "category": "交通",
+        "monthlyBudget": 200
+      },
+      {
+        "category": "购物",
+        "monthlyBudget": 300
+      },
+      {
+        "category": "娱乐",
+        "monthlyBudget": 400
+      },
+      {
+        "category": "居住",
+        "monthlyBudget": 2200
+      },
+      {
+        "category": "医疗",
+        "monthlyBudget": 200
+      },
+      {
+        "category": "其他",
+        "monthlyBudget": 200
+      }
+    ]
+  },
+  "summary": {
+    "assetTotal": 0,
+    "receivableTotal": 0,
+    "platformDebtTotal": 0,
+    "personalDebtTotal": 0,
+    "netAsset": 0,
+    "currentMonthDue": 0,
+    "currentMonthIncome": 0,
+    "currentMonthExpense": 0,
+    "currentMonthRepayment": 0,
+    "assetBalances": [
+      {
+        "name": "微信",
+        "amount": 0
+      },
+      {
+        "name": "支付宝",
+        "amount": 0
+      },
+      {
+        "name": "中国银行储蓄卡",
+        "amount": 0
+      },
+      {
+        "name": "现金",
+        "amount": 0
+      }
+    ],
+    "platformDebtBalances": [
+      {
+        "name": "花呗",
+        "amount": 0
+      },
+      {
+        "name": "借呗",
+        "amount": 0
+      },
+      {
+        "name": "美团月付",
+        "amount": 0
+      },
+      {
+        "name": "中国银行信用卡",
+        "amount": 0
+      },
+      {
+        "name": "其他负债",
+        "amount": 0
+      }
+    ],
+    "personalDebtBalances": [],
+    "receivables": [],
+    "dueItems": [],
+    "latestEntry": null
+  },
+  "entries": [],
+  "installments": [],
+  "series": {
+    "dailyExpense": [
+      {
+        "date": "2026-05-01",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-02",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-03",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-04",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-05",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-06",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-07",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-08",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-09",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-10",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-11",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-12",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-13",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-14",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-15",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-16",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-17",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-18",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-19",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-20",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-21",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-22",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-23",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-24",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-25",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-26",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-27",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-28",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-29",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-30",
+        "amount": 0
+      },
+      {
+        "date": "2026-05-31",
+        "amount": 0
+      }
+    ],
+    "threeMonthTrend": [
+      {
+        "month": "2026-03",
+        "income": 0,
+        "expense": 0,
+        "repayment": 0,
+        "net": 0
+      },
+      {
+        "month": "2026-04",
+        "income": 0,
+        "expense": 0,
+        "repayment": 0,
+        "net": 0
+      },
+      {
+        "month": "2026-05",
+        "income": 0,
+        "expense": 0,
+        "repayment": 0,
+        "net": 0
+      }
+    ],
+    "categoryExpense": [
+      {
+        "category": "餐饮",
+        "amount": 0,
+        "budget": 1100,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "交通",
+        "amount": 0,
+        "budget": 200,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "购物",
+        "amount": 0,
+        "budget": 300,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "娱乐",
+        "amount": 0,
+        "budget": 400,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "居住",
+        "amount": 0,
+        "budget": 2200,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "医疗",
+        "amount": 0,
+        "budget": 200,
+        "budgetRatio": 0,
+        "share": 0
+      },
+      {
+        "category": "其他",
+        "amount": 0,
+        "budget": 200,
+        "budgetRatio": 0,
+        "share": 0
+      }
+    ]
+  },
+  "anomalies": []
+}

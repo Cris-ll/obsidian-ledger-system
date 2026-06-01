@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2D7A5E</color>
+    <color name="colorPrimaryDark">#1F5C46</color>
+    <color name="colorAccent">#B57A42</color>
+    <color name="financeSurface">#F5F7F9</color>
+    <color name="financeText">#111B24</color>
+</resources>
